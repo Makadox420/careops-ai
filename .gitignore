@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local generated data can be recreated.
+data/raw/
+data/processed/
+
+# Keep trained demo artifacts for portfolio review unless you choose to retrain in CI.
+!artifacts/
+!artifacts/metrics.json
+!artifacts/feature_importance.csv
+!artifacts/risk_model.joblib
